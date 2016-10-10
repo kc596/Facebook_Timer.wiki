@@ -1,5 +1,3 @@
-## Files
-
 There are various components of Facebook_Timer extension which are explained as follows:-
 
 *  **manifest.json**  
