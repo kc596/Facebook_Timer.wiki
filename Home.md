@@ -7,6 +7,8 @@ The various files in Facebook_Timer extension are:-
 *  **manifest.json**  
 manifest is nothing more than a metadata file in JSON format that contains properties like extension's name,  description, version number and so on. At a high level, it is used to declare to Chrome what the extension is going to do, and what permissions it requires in order to do those things. 
 
+> All the files written inside _content_scripts_ of `manifest.json` file are injected on facebook's page and will be referred to as content-script from now.
+
 * **icon.png**  
 This is an image file which shows as action icon of the extension.
 
@@ -27,4 +29,3 @@ This is our popup page and shows up on clicking the action icon of the extension
 * **style.css**  
 This is the stylesheet file which contains css properties aka styling of popup page and timer that is shown of facebook's page. 
 
-> All the files written inside _content_scripts_ of `manifest.json` file are injected on facebook's page.
