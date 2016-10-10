@@ -7,3 +7,5 @@
     + popup.js
     + popup.html
     + style.css
+ - [Version History](https://github.com/kc596/Facebook_Timer/wiki/Version-History)
+ - FAQ
