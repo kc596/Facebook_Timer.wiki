@@ -1,7 +1,9 @@
 ## Introduction
 
 Google Chrome extensions are very easy and develop and follows a smooth development structure 👍 but before contributing to this extension, there are few basic things you need to know.  
+
 This extension is nothing but a combination of few _JavaScript_ files(the main job in done by scripts only), one _html_ page(for showing popup on clicking the action button), one _stylesheet_(for styling of timer and popup page), a _manifest.json_ file and last but not the least _icon.png_ for showing the icon.  
+
 These files are well explained in [Components](https://github.com/kc596/Facebook_Timer/wiki/Components) page.
 
 First lets have a look at the working of extension. Consider the following images:  
