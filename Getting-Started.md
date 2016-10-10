@@ -11,4 +11,9 @@ First lets have a look at the working of extension. Consider the following image
 2. The second image shows action button and popup.  
 
 ![Facebook's page showing timer at header](https://github.com/kc596/Facebook_Timer/blob/master/wiki_files/timer.png)
+
+***
+
 ![Facebook_Timer popup](https://github.com/kc596/Facebook_Timer/blob/master/wiki_files/action.png)
+
+***
