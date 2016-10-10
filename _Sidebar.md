@@ -1,4 +1,9 @@
 * User Guide
  - [Getting Started](https://github.com/kc596/Facebook_Timer/wiki/Getting-Started)
  - [Components](https://github.com/kc596/Facebook_Timer/wiki/Components)
- - Files
+    + manifest.json
+    + functions.js 
+    + timer.js
+    + popup.js
+    + popup.html
+    + style.css
