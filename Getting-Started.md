@@ -7,7 +7,7 @@ This extension is nothing but a combination of few _JavaScript_ files(the main j
 These files are well explained in [Components](https://github.com/kc596/Facebook_Timer/wiki/Components) page.
 
 First lets have a look at the working of extension. Consider the following images:  
-1. The first image shows how the timer is shown on browser while surfing facebook.  
+1. The first image shows how the timer looks on browser while surfing facebook.  
 2. The second image shows action button and popup.  
 
 ![Facebook's page showing timer at header](https://github.com/kc596/Facebook_Timer/blob/master/wiki_files/timer.png)
