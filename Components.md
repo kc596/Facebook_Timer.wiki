@@ -25,3 +25,4 @@ This is our popup page and shows up on clicking the action icon of the extension
 * **style.css**  
 This is the stylesheet file which contains css properties aka styling of popup page and timer that is shown of facebook's page. 
 
+All other files - LICENSE, README.md and wiki_files directory have no role in functionality of this extension.
